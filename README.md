@@ -45,7 +45,7 @@ modules** — not as prompt vibes.
 ## Quickstart (fully offline, no credentials)
 
 ```bash
-git clone https://github.com/chandrahas748812-cmyk/clinical-ai-guardian
+git clone https://github.com/chandrahas-mididuddi/clinical-ai-guardian
 cd clinical-ai-guardian
 pip install -r requirements.txt   # fastapi/uvicorn only needed to serve
 python example.py                 # end-to-end demo on synthetic notes
@@ -144,7 +144,7 @@ src/
   api/              server.py
   audit/            logger.py
 configs/            pipeline.yaml, privacy.yaml, guardrails.yaml,
-                    baseline.json, golden.jsonl, api_keys.txt
+                    baseline.json, golden.jsonl, api_keys.example.txt
 data/               synthetic clinical notes (fictional)
 tests/              41 tests
 Dockerfile, docker-compose.yml

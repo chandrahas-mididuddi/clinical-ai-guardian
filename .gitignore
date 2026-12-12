@@ -7,3 +7,4 @@ audit_logs/
 checkpoints/
 .venv/
 .env
+configs/api_keys.txt
