@@ -1,5 +1,8 @@
 # Clinical AI Guardian
 
+
+> **Demo:** [DEMO.md](DEMO.md) · **Metrics:** [METRICS.md](METRICS.md) · ![Architecture](docs/architecture.svg)
+
 A HIPAA-aware, production-hardened **clinical document intelligence platform** — the reference architecture for safe LLM applications over sensitive health data.
 
 Ask clinical questions over documents. Every query passes through **PII redaction**, **hybrid retrieval**, an **agentic reasoning pipeline** with **human-in-the-loop** escalation, and **input/output guardrails** — with every decision written to a **tamper-evident audit log**.
