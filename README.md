@@ -1,7 +1,7 @@
 # Clinical AI Guardian
 
 
-> **Demo:** [DEMO.md](DEMO.md) · **Metrics:** [METRICS.md](METRICS.md) · ![Architecture](docs/architecture.svg)
+> **Live demo:** https://chandrahas-mididuddi.github.io/clinical-ai-guardian/ · **Demo guide:** [DEMO.md](DEMO.md) · **Metrics:** [METRICS.md](METRICS.md) · ![Architecture](docs/architecture.svg)
 
 A HIPAA-aware, production-hardened **clinical document intelligence platform** — the reference architecture for safe LLM applications over sensitive health data.
 
